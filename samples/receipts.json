@@ -1,0 +1,25 @@
+[
+  {
+    "action": "rural-payment",
+    "desk": "settlement",
+    "ref": "tx-7",
+    "delayed": true,
+    "evidence": {
+      "state": "credited",
+      "line_amounts": {
+        "L1": 1800,
+        "L2": 2600
+      }
+    }
+  },
+  {
+    "action": "inventory-return",
+    "desk": "town-pickup",
+    "ref": "L1",
+    "delayed": false,
+    "evidence": {
+      "returned": 1,
+      "resellable": false
+    }
+  }
+]

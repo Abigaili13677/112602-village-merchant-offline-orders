@@ -1,0 +1,25 @@
+{
+  "order": "order-7",
+  "lines": {
+    "L1": {
+      "seller": "farm-a",
+      "units": 2,
+      "cents": 1800
+    },
+    "L2": {
+      "seller": "farm-b",
+      "units": 1,
+      "cents": 2600
+    }
+  },
+  "sites": {
+    "hill-shop": {
+      "L1": 2,
+      "L2": 1
+    },
+    "town-pickup": {
+      "L1": 2,
+      "L2": 0
+    }
+  }
+}

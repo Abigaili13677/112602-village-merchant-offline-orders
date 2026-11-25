@@ -1,0 +1,55 @@
+[
+  {
+    "sequence": 1,
+    "at": 9,
+    "source": "point-a",
+    "facts": {
+      "transaction": "tx-7",
+      "order": "order-7",
+      "lines": [
+        "L1",
+        "L2"
+      ],
+      "observed": "printed"
+    }
+  },
+  {
+    "sequence": 2,
+    "at": 12,
+    "source": "buyer",
+    "facts": {
+      "line": "L1",
+      "move_to": "town-pickup"
+    }
+  },
+  {
+    "sequence": 3,
+    "at": 15,
+    "source": "town-pickup",
+    "facts": {
+      "line": "L1",
+      "picked": 1,
+      "holder": "buyer"
+    }
+  },
+  {
+    "sequence": 4,
+    "at": 20,
+    "source": "payment",
+    "facts": {
+      "transaction": "tx-7",
+      "state": "credited",
+      "paid_at": 10
+    }
+  },
+  {
+    "sequence": 5,
+    "at": 25,
+    "source": "returns",
+    "facts": {
+      "line": "L1",
+      "returned": 1,
+      "condition": "pending"
+    }
+  }
+]
